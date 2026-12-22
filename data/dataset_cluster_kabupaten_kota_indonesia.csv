@@ -1,0 +1,515 @@
+wilayah,jenis,provinsi,pdrb_perkapita,kemiskinan,pengangguran,ipm,kepadatan_penduduk,rasio_sekolah,harapan_hidup,akses_internet,tenaga_kerja_industri,pertumbuhan_ekonomi,belanja_daerah
+Kabupaten Salatiga,Kabupaten,Lampung,117.45,3.86,7.15,85.05,3079,92.84,70.59,88.83,46.13,5.94,10.15
+Kabupaten Bima,Kabupaten,Nusa Tenggara Barat,120.69,3.74,6.09,77.55,1814,84.46,67.76,89.75,53.92,6.87,11.1
+Kabupaten Payakumbuh,Kabupaten,Jawa Timur,131.35,2.08,7.46,81.22,899,87.54,70.19,87.4,62.25,7.25,11.95
+Kabupaten Subulussalam,Kabupaten,Bengkulu,94.13,4.82,5.28,82.42,1696,92.69,72.51,80.2,37.37,5.28,10.8
+Kabupaten Kota Administrasi Jakarta Pusat,Kabupaten,Papua Barat Daya,30.21,13.84,4.74,71.11,1824,87.07,69.97,60.41,6.18,6.01,16.12
+Kabupaten Tangerang Selatan,Kabupaten,Sumatera Barat,123.97,3.16,6.19,82.66,1314,83.47,68.41,94.88,44.17,6.21,17.42
+Kabupaten Palangkaraya,Kabupaten,Sumatera Selatan,128.56,4.5,8.36,79.71,1464,96.82,64.14,93.45,69.23,6.22,12.35
+Kabupaten Pekalongan,Kabupaten,Jawa Timur,105.51,4.09,4.51,81.56,981,84.96,70.49,91.79,59.82,6.32,13.32
+Kabupaten Lhokseumawe,Kabupaten,Papua Tengah,119.4,4.01,8.1,82.94,1107,81.68,72.89,89.19,58.03,5.66,12.02
+Kabupaten Padang Sidempuan,Kabupaten,Papua Selatan,42.65,11.75,4.78,68.31,1904,98.43,72.52,52.38,14.19,5.66,11.7
+Kabupaten Sibolga,Kabupaten,Jawa Timur,25.81,15.92,5.26,73.93,1465,83.16,75.43,56.65,16.51,6.15,15.16
+Kabupaten Kota Administrasi Jakarta Timur,Kabupaten,Papua Barat Daya,59.09,10.81,4.4,77.17,933,89.5,70.49,91.14,23.07,3.85,12.27
+Kabupaten Tangerang Selatan,Kabupaten,Aceh,108.75,3.97,7.08,84.1,2313,82.85,72.68,88.87,58.07,6.71,5.57
+Kabupaten Pangkalpinang,Kabupaten,Sulawesi Tenggara,72.22,8.52,6.58,73.53,1796,90.25,73.04,70.08,33.65,4.72,12.93
+Kabupaten Palembang,Kabupaten,Nusa Tenggara Barat,135.86,2.79,9.87,81.95,525,92.94,75.48,87.23,63.94,4.58,15.85
+Kabupaten Depok,Kabupaten,DI Yogyakarta,74.95,9.64,7.7,75.51,684,88.61,73.02,73.48,23.77,5.68,15.31
+Kabupaten Solok,Kabupaten,Bengkulu,110.2,5.45,6.24,87.44,429,91.41,71.33,93.13,41.14,6.11,13.89
+Kabupaten Salatiga,Kabupaten,Sulawesi Utara,108.91,3.15,4.99,81.11,254,89.87,73.16,94.28,49.71,4.52,12.61
+Kabupaten Tasikmalaya,Kabupaten,Kalimantan Timur,70.7,5.71,6.16,77.12,122,84.31,73.55,84.5,37.38,5.91,14.06
+Kabupaten Sibolga,Kabupaten,Bali,167.79,4.57,7.64,83.91,2258,85.14,71.29,93.26,45.48,4.91,12.33
+Kabupaten Bekasi,Kabupaten,Sulawesi Barat,144.72,2.13,7.19,78.77,1564,83.61,69.85,87.64,56.71,6.08,9.08
+Kabupaten Banjarmasin,Kabupaten,Sulawesi Utara,113.25,4.05,5.85,86.29,1686,85.69,74.56,93.17,31.8,4.61,11.54
+Kabupaten Kota Administrasi Jakarta Barat,Kabupaten,Papua Tengah,76.06,9.73,4.6,75.33,3265,91.02,68.22,75.15,25.43,6.32,20.49
+Kabupaten Prabumulih,Kabupaten,Kalimantan Utara,150.65,1.98,7.52,83.53,2274,84.37,71.82,89.17,62.66,2.16,7.9
+Kabupaten Lubuklinggau,Kabupaten,Jambi,106.21,2.75,8.13,79.14,2941,81.82,75.49,87.8,49.05,5.41,8.07
+Kabupaten Cimahi,Kabupaten,Jawa Timur,75.55,8.4,5.2,76.14,2162,96.93,68.29,75.69,30.79,7.53,4.19
+Kabupaten Kupang,Kabupaten,Sumatera Selatan,126.96,4.09,8.28,79.75,910,93.25,73.07,91.17,57.04,4.71,15.6
+Kabupaten Kota Administrasi Jakarta Utara,Kabupaten,Bengkulu,48.07,18.44,5.83,67.34,2110,88.9,72.35,54.08,18.74,6.68,9.63
+Kabupaten Pontianak,Kabupaten,Nusa Tenggara Barat,50.47,15.39,4.98,71.2,2805,89.11,74.05,63.78,19.07,5.09,13.3
+Kabupaten Tanjungbalai,Kabupaten,Kalimantan Utara,127.4,3.6,8.6,79.36,285,94.79,74.37,100.0,53.96,6.02,14.51
+Kabupaten Manado,Kabupaten,Kalimantan Utara,69.85,6.21,5.88,74.65,674,87.39,73.24,83.85,28.97,4.84,8.71
+Kabupaten Bogor,Kabupaten,DI Yogyakarta,72.92,8.49,5.29,75.06,92,85.41,71.36,79.39,19.86,5.71,17.9
+Kabupaten Mataram,Kabupaten,Jambi,147.15,3.34,7.98,78.99,1822,84.86,73.56,91.93,58.27,6.93,11.56
+Kabupaten Tangerang,Kabupaten,Papua Selatan,138.03,4.19,7.6,81.45,726,89.12,73.49,92.05,60.59,6.85,15.84
+Kabupaten Binjai,Kabupaten,DKI Jakarta,66.53,13.7,6.07,69.37,660,86.0,65.63,73.33,10.96,4.87,8.96
+Kabupaten Binjai,Kabupaten,Sulawesi Utara,71.8,8.68,7.68,77.9,1991,82.4,77.49,74.54,23.71,6.58,10.12
+Kabupaten Payakumbuh,Kabupaten,Papua Tengah,95.74,4.85,7.89,83.48,1505,89.23,70.65,85.62,56.4,6.02,7.73
+Kabupaten Tarakan,Kabupaten,Kalimantan Tengah,107.86,4.12,7.01,83.42,2777,90.66,69.75,84.38,35.73,6.95,12.46
+Kabupaten Kota Administrasi Jakarta Timur,Kabupaten,Jawa Timur,127.69,4.07,8.56,85.51,2145,95.84,69.11,88.76,55.77,6.09,16.23
+Kabupaten Kendari,Kabupaten,Kalimantan Tengah,27.41,12.45,3.16,68.46,1574,97.14,67.86,63.02,22.51,3.7,11.78
+Kabupaten Langsa,Kabupaten,Nusa Tenggara Barat,115.76,3.97,4.43,81.82,1866,84.3,70.46,83.48,53.36,4.34,11.75
+Kabupaten Palembang,Kabupaten,DI Yogyakarta,81.46,6.03,6.3,74.94,464,86.23,68.41,73.24,29.25,7.36,12.14
+Kabupaten Cilegon,Kabupaten,DI Yogyakarta,38.0,16.64,5.09,68.56,969,86.12,71.17,62.3,18.79,3.1,5.94
+Kabupaten Kota Administrasi Jakarta Utara,Kabupaten,Sulawesi Tengah,58.67,20.93,4.95,70.15,2619,88.36,69.13,60.18,30.39,3.79,12.81
+Kabupaten Balikpapan,Kabupaten,Kepulauan Riau,60.92,5.16,5.15,73.84,1492,96.4,72.23,88.12,36.17,4.54,18.09
+Kabupaten Probolinggo,Kabupaten,Kepulauan Bangka Belitung,140.78,2.46,7.81,79.25,3409,82.01,73.69,86.47,65.56,4.75,10.05
+Kabupaten Lubuklinggau,Kabupaten,Papua Tengah,62.89,6.27,5.85,74.34,1261,84.46,70.27,79.62,29.65,6.16,14.0
+Kabupaten Subulussalam,Kabupaten,Papua Barat Daya,35.22,16.3,5.95,65.66,2070,85.18,66.59,61.8,11.69,3.77,12.19
+Kabupaten Binjai,Kabupaten,Papua Barat Daya,47.6,13.29,5.84,65.68,848,89.24,69.42,57.54,8.94,5.02,16.03
+Kabupaten Tanjungbalai,Kabupaten,Kalimantan Utara,118.46,4.34,6.87,82.06,703,91.89,71.39,97.77,45.17,5.77,9.58
+Kabupaten Mataram,Kabupaten,Kepulauan Bangka Belitung,45.87,15.53,6.37,69.51,1012,86.84,73.18,60.36,12.94,4.98,13.16
+Kabupaten Jambi,Kabupaten,Sumatera Selatan,141.13,4.87,6.17,84.4,491,79.65,70.95,87.96,31.7,5.42,18.71
+Kabupaten Singkawang,Kabupaten,Lampung,136.54,3.28,8.83,76.58,21,94.72,73.02,92.94,64.63,4.98,14.53
+Kabupaten Bekasi,Kabupaten,DKI Jakarta,67.71,16.55,5.45,68.08,643,89.36,70.57,52.05,19.15,5.88,13.33
+Kabupaten Surakarta,Kabupaten,Jambi,55.38,14.47,4.93,67.04,2256,84.39,74.61,54.89,16.89,6.76,13.65
+Kabupaten Gorontalo,Kabupaten,Sulawesi Utara,63.77,13.68,3.96,65.44,1444,90.4,68.62,68.47,18.27,7.85,12.52
+Kabupaten Kotamobagu,Kabupaten,Papua Barat,71.31,9.45,6.28,76.45,3382,95.73,76.78,73.26,33.3,4.89,8.04
+Kabupaten Cirebon,Kabupaten,Papua Tengah,108.11,4.06,7.59,78.62,1073,83.94,67.04,97.65,46.74,6.22,12.29
+Kabupaten Purwokerto,Kabupaten,Lampung,54.52,5.41,5.46,79.34,1254,87.64,63.91,76.44,19.48,5.35,11.08
+Kabupaten Palopo,Kabupaten,Kalimantan Selatan,120.44,5.85,7.63,81.46,1559,89.07,71.93,84.47,68.59,5.6,11.42
+Kabupaten Sabang,Kabupaten,Nusa Tenggara Timur,39.26,14.36,5.17,67.91,1245,96.52,64.05,53.01,15.53,6.49,16.98
+Kabupaten Bekasi,Kabupaten,DKI Jakarta,24.27,14.97,4.83,66.18,3252,93.68,75.81,52.56,9.45,6.12,7.48
+Kabupaten Tual,Kabupaten,Aceh,63.71,8.98,4.58,77.43,2210,91.22,70.92,76.56,27.38,6.56,7.68
+Kabupaten Sukabumi,Kabupaten,Papua,142.32,4.09,7.69,81.65,1315,86.39,75.15,87.0,65.54,4.7,6.37
+Kabupaten Padang,Kabupaten,Papua,86.65,4.61,5.22,85.51,1711,88.52,70.37,79.59,61.57,5.8,11.85
+Kabupaten Tidore Kepulauan,Kabupaten,Kalimantan Barat,152.07,3.61,8.15,80.27,210,82.26,74.23,91.77,61.85,5.57,11.26
+Kabupaten Medan,Kabupaten,Kepulauan Riau,70.22,8.7,5.26,74.44,1908,80.49,75.09,79.18,23.15,5.87,13.02
+Kabupaten Kendari,Kabupaten,DKI Jakarta,124.74,5.67,7.51,78.32,1526,91.59,69.82,83.6,43.0,5.59,8.98
+Kabupaten Tomohon,Kabupaten,Kalimantan Tengah,38.88,11.78,4.28,66.3,550,100.0,73.48,51.17,20.27,5.58,8.57
+Kabupaten Semarang,Kabupaten,Sumatera Utara,120.5,3.42,6.62,87.12,796,88.83,77.31,89.52,57.19,4.77,19.25
+Kabupaten Metro,Kabupaten,Kalimantan Utara,78.49,6.88,6.43,77.95,772,87.76,71.78,81.73,19.01,6.02,12.71
+Kabupaten Purwokerto,Kabupaten,Banten,89.97,4.38,7.11,83.12,1959,88.65,67.02,95.4,54.67,5.83,12.83
+Kabupaten Pasuruan,Kabupaten,Banten,114.07,2.72,5.42,84.11,1528,89.15,74.81,89.8,53.45,4.88,12.38
+Kabupaten Ambon,Kabupaten,Sumatera Selatan,40.38,14.7,4.89,69.44,605,88.07,70.68,54.65,21.28,6.85,12.79
+Kabupaten Banjar,Kabupaten,Jambi,150.64,2.01,8.27,82.78,982,96.05,78.9,92.33,66.39,5.04,10.22
+Kabupaten Kotamobagu,Kabupaten,Kepulauan Bangka Belitung,59.53,20.74,4.68,68.16,581,83.98,69.7,56.03,8.28,5.37,12.94
+Kabupaten Kupang,Kabupaten,Papua Tengah,161.01,2.5,8.98,80.57,377,90.91,72.5,91.8,64.05,5.89,13.16
+Kabupaten Subulussalam,Kabupaten,Bali,69.55,14.09,4.67,67.75,2689,96.1,70.29,54.11,11.81,4.57,13.89
+Kabupaten Padangpanjang,Kabupaten,DI Yogyakarta,118.96,4.13,8.2,77.97,887,87.06,72.86,98.19,70.78,5.73,14.63
+Kabupaten Kediri,Kabupaten,Kalimantan Barat,65.1,15.47,4.4,66.24,3294,86.41,72.67,52.88,14.83,5.38,16.75
+Kabupaten Tanjungpinang,Kabupaten,Kalimantan Utara,70.27,14.41,4.71,71.09,2083,87.2,73.77,62.77,24.23,6.51,15.28
+Kabupaten Balikpapan,Kabupaten,Papua Barat,50.07,19.2,6.37,71.76,1646,95.03,69.55,62.54,14.16,5.77,10.43
+Kabupaten Padang Sidempuan,Kabupaten,Lampung,130.57,4.78,8.19,81.09,2145,99.82,71.08,86.56,64.48,5.62,13.0
+Kabupaten Lubuklinggau,Kabupaten,Jawa Timur,133.66,3.9,6.78,83.22,1694,94.37,68.92,90.93,44.43,5.53,9.2
+Kabupaten Prabumulih,Kabupaten,Kalimantan Selatan,127.93,2.48,5.94,82.75,944,98.41,67.66,97.83,47.47,3.2,13.76
+Kabupaten Tegal,Kabupaten,Papua Barat Daya,119.96,2.48,8.71,81.49,2372,92.25,71.7,89.74,52.32,7.25,7.72
+Kabupaten Pangkalpinang,Kabupaten,Papua Barat Daya,99.49,2.81,7.95,81.49,248,96.22,71.75,91.04,62.11,6.52,13.37
+Kabupaten Pagaralam,Kabupaten,Aceh,116.85,4.57,6.95,83.29,2209,88.55,76.32,96.65,49.57,4.72,19.2
+Kabupaten Pematangsiantar,Kabupaten,Riau,129.2,2.07,8.13,79.64,1053,79.55,70.64,95.36,56.08,2.98,5.66
+Kabupaten Bukittinggi,Kabupaten,Jambi,121.41,4.79,6.93,80.07,341,96.52,74.63,89.76,47.97,5.18,12.11
+Kabupaten Pontianak,Kabupaten,Kalimantan Selatan,113.13,1.96,6.25,80.64,3297,92.2,70.29,84.99,45.75,5.97,17.6
+Kabupaten Samarinda,Kabupaten,Papua,148.49,3.56,7.35,82.4,2135,94.25,70.39,93.57,65.37,6.72,12.79
+Kabupaten Tebingtinggi,Kabupaten,Nusa Tenggara Barat,65.75,13.93,6.94,69.4,1179,91.12,73.57,53.44,12.58,4.83,11.9
+Kabupaten Bengkulu,Kabupaten,DI Yogyakarta,172.85,5.23,8.44,81.08,477,87.71,66.99,92.48,63.68,5.8,14.59
+Kabupaten Bandar Lampung,Kabupaten,Papua Pegunungan,40.17,20.72,3.97,66.07,3183,86.71,75.24,59.57,20.24,5.36,11.31
+Kabupaten Prabumulih,Kabupaten,Banten,53.84,17.96,3.62,71.95,1895,91.47,72.78,67.66,11.87,4.85,9.31
+Kabupaten Tomohon,Kabupaten,Sulawesi Selatan,129.49,4.67,8.54,80.26,2648,80.3,70.91,95.09,42.91,4.28,6.82
+Kabupaten Serang,Kabupaten,Bengkulu,127.41,3.53,6.85,81.91,217,93.98,70.52,92.39,48.61,3.84,10.29
+Kabupaten Tegal,Kabupaten,Sulawesi Tenggara,88.01,9.7,5.45,75.3,1881,91.15,75.09,76.07,44.54,5.64,10.96
+Kabupaten Palembang,Kabupaten,Sulawesi Tenggara,43.04,15.79,5.16,70.46,1419,89.39,66.01,58.36,18.66,6.32,13.39
+Kabupaten Padangpanjang,Kabupaten,Sulawesi Barat,124.97,1.1,8.59,81.72,2112,83.73,70.13,95.54,39.68,7.31,11.24
+Kabupaten Malang,Kabupaten,Bengkulu,113.26,4.87,7.0,82.3,1442,90.01,75.15,91.82,67.23,6.51,16.75
+Kabupaten Dumai,Kabupaten,Sulawesi Tengah,77.66,5.71,7.43,73.71,1435,90.64,72.96,79.82,24.72,5.82,18.45
+Kabupaten Lubuklinggau,Kabupaten,Bengkulu,139.07,3.26,8.96,83.38,2201,87.51,76.13,87.09,63.58,5.25,12.5
+Kabupaten Sawahlunto,Kabupaten,Jawa Tengah,126.54,3.52,6.9,78.12,508,78.23,70.08,98.38,54.92,4.08,18.57
+Kabupaten Prabumulih,Kabupaten,Papua Selatan,55.1,13.94,7.45,70.96,3790,82.05,67.06,55.73,5.0,6.42,21.76
+Kabupaten Tegal,Kabupaten,Kepulauan Bangka Belitung,58.84,17.69,5.79,70.71,1604,88.69,69.74,63.31,16.41,5.12,5.23
+Kabupaten Tidore Kepulauan,Kabupaten,Jawa Barat,68.82,6.02,4.7,76.36,70,84.05,74.82,86.35,36.43,4.42,11.1
+Kabupaten Tebingtinggi,Kabupaten,Sulawesi Barat,141.0,2.53,8.11,78.33,92,91.2,71.94,89.59,61.92,5.95,12.9
+Kabupaten Bandung,Kabupaten,Jambi,58.64,16.38,4.77,69.24,1540,85.49,70.01,61.8,15.24,4.0,19.0
+Kabupaten Kotamobagu,Kabupaten,Papua Tengah,91.34,3.31,5.78,83.79,826,90.39,69.49,88.53,57.98,7.55,7.25
+Kabupaten Cilegon,Kabupaten,Riau,114.65,4.63,6.91,81.63,1352,93.82,78.63,89.35,48.35,4.84,6.52
+Kabupaten Depok,Kabupaten,Sumatera Selatan,128.23,6.08,7.2,84.28,2068,97.14,70.86,98.71,56.68,5.2,9.67
+Kabupaten Bima,Kabupaten,DKI Jakarta,34.85,14.05,3.98,69.07,55,90.65,74.5,52.61,16.17,3.41,13.5
+Kabupaten Tanjungbalai,Kabupaten,Maluku Utara,57.28,12.37,6.87,69.84,2058,89.38,73.62,53.06,14.72,4.48,12.68
+Kabupaten Tidore Kepulauan,Kabupaten,DI Yogyakarta,30.86,15.67,4.3,67.53,2109,83.54,71.05,66.65,20.46,6.61,12.57
+Kabupaten Sungai Penuh,Kabupaten,Riau,176.39,3.89,8.19,80.38,2208,93.78,69.64,92.53,59.09,4.07,4.66
+Kabupaten Palu,Kabupaten,Sulawesi Utara,117.62,2.9,4.35,82.78,2338,89.41,71.7,100.0,47.95,6.32,10.84
+Kabupaten Langsa,Kabupaten,Sulawesi Utara,73.21,8.64,5.13,77.98,2036,84.51,72.08,76.95,24.71,5.39,16.34
+Kabupaten Metro,Kabupaten,Sulawesi Barat,75.7,7.95,6.62,78.78,188,83.67,71.08,81.35,30.07,4.79,11.25
+Kabupaten Pariaman,Kabupaten,Sulawesi Tenggara,45.57,17.59,5.13,69.97,560,88.28,68.37,58.45,5.12,6.0,18.12
+Kabupaten Banjarbaru,Kabupaten,Kepulauan Riau,154.38,3.29,9.49,81.3,1197,87.06,72.51,90.65,56.32,5.56,12.01
+Kabupaten Sungai Penuh,Kabupaten,Nusa Tenggara Timur,138.74,4.69,8.95,78.03,133,87.88,68.49,81.78,65.61,3.6,14.17
+Kabupaten Kota Administrasi Jakarta Selatan,Kabupaten,Riau,121.39,3.42,3.91,80.91,1683,88.92,73.74,91.96,36.17,5.52,8.11
+Kabupaten Kota Administrasi Jakarta Selatan,Kabupaten,Kalimantan Tengah,127.95,3.84,6.47,80.13,1327,97.56,67.88,87.78,40.92,3.79,17.88
+Kabupaten Medan,Kabupaten,Riau,42.91,13.99,6.24,67.79,1012,99.79,70.18,70.78,18.39,6.14,13.2
+Kabupaten Bogor,Kabupaten,Papua,156.03,5.06,8.03,79.49,3513,89.68,70.9,93.84,55.93,5.58,6.61
+Kabupaten Palangkaraya,Kabupaten,Riau,95.43,5.2,5.84,79.91,2218,93.98,69.73,92.68,57.49,3.98,18.01
+Kabupaten Bogor,Kabupaten,Jawa Barat,105.16,3.75,7.83,83.11,856,93.64,72.17,92.28,65.32,5.67,18.11
+Kabupaten Pekalongan,Kabupaten,Jambi,140.16,4.04,9.07,80.27,466,99.28,68.69,88.64,53.73,5.18,10.89
+Kabupaten Blitar,Kabupaten,Sulawesi Tengah,114.61,4.82,7.36,80.83,1251,97.04,73.47,89.16,50.26,6.13,14.65
+Kabupaten Batam,Kabupaten,Papua Pegunungan,153.47,3.68,6.7,81.8,2086,95.19,72.06,89.39,56.83,5.71,18.81
+Kabupaten Dumai,Kabupaten,Papua Barat Daya,113.61,6.6,7.07,78.48,2789,92.37,71.58,93.77,51.05,4.18,11.16
+Kabupaten Bukittinggi,Kabupaten,Sumatera Selatan,36.49,14.26,5.79,72.34,1944,94.98,70.17,60.76,9.02,5.27,12.06
+Kabupaten Singkawang,Kabupaten,Papua Barat Daya,60.58,9.3,5.68,76.84,2222,87.14,77.18,72.68,26.94,5.0,12.9
+Kabupaten Madiun,Kabupaten,Bali,148.65,2.08,6.24,77.95,4058,86.18,72.55,97.05,56.69,6.94,20.02
+Kabupaten Tangerang,Kabupaten,Kalimantan Tengah,171.23,4.71,9.02,82.19,681,88.98,71.49,95.11,56.69,4.95,14.79
+Kabupaten Balikpapan,Kabupaten,Bali,54.55,16.27,6.68,66.72,366,88.59,71.63,56.64,11.42,6.91,14.52
+Kabupaten Pekalongan,Kabupaten,Kepulauan Bangka Belitung,57.71,11.71,7.02,77.16,1127,94.44,77.65,76.64,23.28,6.94,10.04
+Kabupaten Batu,Kabupaten,Sulawesi Barat,56.56,8.28,4.03,76.65,94,91.57,70.4,77.11,26.74,4.23,0.51
+Kabupaten Banjar,Kabupaten,Jambi,109.59,5.77,8.16,81.09,501,90.51,74.3,86.99,51.75,6.63,11.6
+Kabupaten Medan,Kabupaten,Sulawesi Barat,106.94,3.12,5.67,81.55,696,96.46,71.19,91.84,55.31,5.38,9.01
+Kabupaten Denpasar,Kabupaten,Jambi,81.52,4.38,8.74,80.44,62,86.35,74.38,92.27,63.1,4.15,13.17
+Kabupaten Singkawang,Kabupaten,Papua,53.72,8.93,5.76,72.77,689,90.0,75.45,84.99,24.86,4.38,12.25
+Kabupaten Padangpanjang,Kabupaten,Kepulauan Bangka Belitung,75.15,9.39,5.98,75.27,427,74.39,73.31,73.03,30.6,6.3,2.55
+Kabupaten Mojokerto,Kabupaten,Jambi,109.81,4.12,10.06,81.04,2874,85.77,69.6,89.09,58.9,4.92,8.19
+Kabupaten Bitung,Kabupaten,Kalimantan Utara,71.47,11.25,6.12,75.5,2383,88.61,71.46,76.25,19.06,8.59,13.2
+Kabupaten Batam,Kabupaten,DKI Jakarta,37.48,14.72,6.35,69.23,831,98.37,75.24,47.93,19.6,4.95,17.12
+Kabupaten Ambon,Kabupaten,Papua Selatan,70.81,9.71,6.28,74.31,1165,86.98,69.13,74.14,37.21,5.82,20.25
+Kabupaten Pematangsiantar,Kabupaten,Papua Barat,93.99,4.02,7.91,81.84,1928,88.06,74.96,92.26,39.5,6.59,22.36
+Kabupaten Banjar,Kabupaten,Papua Tengah,76.96,8.65,5.99,75.29,1668,95.59,68.98,80.03,27.93,6.54,17.27
+Kabupaten Batu,Kabupaten,Bengkulu,127.64,1.38,7.39,83.59,995,93.2,73.64,91.91,54.0,5.16,10.53
+Kabupaten Padang Sidempuan,Kabupaten,Bali,104.12,3.08,8.12,81.36,2498,86.84,73.21,96.09,60.17,5.38,8.39
+Kabupaten Padangpanjang,Kabupaten,Bengkulu,136.49,2.32,9.19,80.07,1241,91.93,70.58,92.8,61.7,6.27,6.62
+Kabupaten Lubuklinggau,Kabupaten,Nusa Tenggara Barat,71.52,11.88,4.8,74.64,1850,91.45,73.9,81.08,31.26,6.51,13.64
+Kabupaten Gorontalo,Kabupaten,DI Yogyakarta,67.1,9.35,7.7,75.73,1379,78.14,74.54,72.15,37.75,4.86,11.64
+Kabupaten Purwokerto,Kabupaten,DI Yogyakarta,73.98,8.38,6.51,75.13,2238,92.08,69.19,81.08,28.18,6.49,9.86
+Kabupaten Bau-Bau,Kabupaten,Papua,53.08,17.1,7.04,68.55,1196,93.0,67.15,55.55,14.9,4.35,7.73
+Kabupaten Cimahi,Kabupaten,Bali,124.25,5.71,6.4,81.66,572,90.19,74.93,90.35,57.3,5.9,12.76
+Kabupaten Banjarbaru,Kabupaten,Sumatera Selatan,55.01,7.89,5.88,67.69,2873,88.31,74.86,45.19,17.56,7.01,17.26
+Kabupaten Bukittinggi,Kabupaten,Nusa Tenggara Barat,134.6,4.74,6.58,78.8,3670,88.12,72.37,88.77,41.25,5.95,12.17
+Kabupaten Kota Administrasi Jakarta Utara,Kabupaten,Aceh,90.34,6.75,5.99,74.52,1462,86.85,69.92,70.08,25.72,3.99,11.67
+Kabupaten Bekasi,Kabupaten,Kepulauan Bangka Belitung,51.94,9.52,5.88,73.08,1819,95.7,66.37,76.14,24.73,5.52,11.36
+Kabupaten Tanjungpinang,Kabupaten,DKI Jakarta,51.71,16.64,4.45,68.36,1521,98.51,71.82,52.43,20.38,4.69,5.95
+Kabupaten Kota Administrasi Jakarta Utara,Kabupaten,Papua Tengah,26.97,11.25,5.47,70.02,1016,89.73,76.84,46.93,19.48,6.3,10.93
+Kabupaten Tangerang Selatan,Kabupaten,Papua Tengah,96.63,1.85,5.78,81.58,1576,87.88,70.05,85.06,46.95,5.57,13.77
+Kabupaten Tomohon,Kabupaten,Lampung,93.64,5.41,6.4,82.04,2453,90.44,70.16,93.54,49.87,5.76,7.43
+Kabupaten Solok,Kabupaten,Kepulauan Riau,111.63,3.97,6.29,81.74,1592,89.8,68.92,80.59,43.61,6.67,8.54
+Kabupaten Tanjungbalai,Kabupaten,Kalimantan Utara,149.39,3.93,7.35,84.55,2500,85.65,76.18,87.23,65.51,5.15,13.15
+Kabupaten Metro,Kabupaten,Sulawesi Tenggara,135.21,3.37,8.81,82.59,162,94.16,75.38,85.01,67.83,4.31,10.36
+Kabupaten Bandung,Kabupaten,Sumatera Barat,56.73,7.57,5.49,77.56,937,87.95,66.95,85.86,39.77,4.59,15.86
+Kabupaten Pontianak,Kabupaten,Kalimantan Utara,134.23,2.77,5.91,81.95,1924,86.63,71.96,91.4,41.52,5.95,12.03
+Kabupaten Bukittinggi,Kabupaten,Kalimantan Timur,121.27,3.39,7.91,80.26,2060,87.52,74.09,90.96,69.59,5.07,16.69
+Kabupaten Tegal,Kabupaten,Banten,115.54,3.89,6.95,78.86,1642,97.66,78.69,84.37,38.45,6.04,14.0
+Kabupaten Tangerang,Kabupaten,Kalimantan Timur,26.99,14.37,4.41,67.76,479,92.74,68.78,56.82,12.64,5.64,20.3
+Kabupaten Tangerang Selatan,Kabupaten,Kepulauan Riau,111.61,1.0,7.71,83.2,1996,86.67,71.68,99.83,52.62,8.04,5.99
+Kabupaten Padang,Kabupaten,DKI Jakarta,135.07,3.97,9.09,81.2,1769,87.28,73.86,93.23,57.65,5.03,13.51
+Kabupaten Sabang,Kabupaten,Sulawesi Selatan,109.56,5.13,6.45,78.45,846,86.02,76.12,96.31,40.75,3.26,24.55
+Kabupaten Jambi,Kabupaten,Jawa Barat,82.67,8.45,5.75,76.57,2055,89.45,71.41,81.13,34.52,5.25,11.22
+Kabupaten Kotamobagu,Kabupaten,Sulawesi Selatan,152.68,4.09,5.06,82.31,1111,94.62,74.84,92.78,59.89,4.63,13.63
+Kabupaten Kendari,Kabupaten,Nusa Tenggara Barat,110.57,2.12,7.37,82.72,2225,91.58,70.08,95.81,63.08,5.83,15.2
+Kabupaten Lhokseumawe,Kabupaten,Bengkulu,52.54,19.57,5.91,69.7,618,88.18,69.77,65.49,14.87,4.72,11.42
+Kabupaten Magelang,Kabupaten,Sumatera Barat,37.08,15.08,3.31,69.43,2159,93.69,67.18,58.01,10.91,4.64,8.92
+Kabupaten Solok,Kabupaten,Jawa Timur,111.2,4.33,7.81,80.47,260,89.3,72.83,83.98,63.81,6.76,6.76
+Kabupaten Surakarta,Kabupaten,Sulawesi Barat,33.77,8.37,7.6,78.48,2307,84.13,73.43,79.26,26.56,5.91,16.24
+Kabupaten Singkawang,Kabupaten,Kalimantan Barat,185.19,3.89,7.49,80.95,1090,86.38,72.46,84.92,55.83,4.58,16.48
+Kabupaten Parepare,Kabupaten,Jawa Timur,110.0,3.99,6.17,82.31,841,87.48,67.96,94.13,41.06,4.58,10.1
+Kabupaten Binjai,Kabupaten,Jawa Tengah,53.74,16.79,5.39,70.7,1396,90.33,70.25,57.04,16.95,2.96,11.46
+Kabupaten Tual,Kabupaten,Kalimantan Selatan,87.07,9.85,6.77,78.47,882,87.42,73.85,78.53,31.38,6.6,11.44
+Kabupaten Bogor,Kabupaten,Jambi,64.6,8.0,6.4,73.11,279,86.46,71.56,64.22,26.15,4.95,17.81
+Kabupaten Sukabumi,Kabupaten,Kalimantan Timur,48.27,16.9,5.82,66.72,2170,83.64,67.34,65.27,14.62,6.22,13.51
+Kabupaten Blitar,Kabupaten,Papua Selatan,59.18,6.26,6.93,73.62,2138,87.36,73.81,87.86,23.7,4.86,11.35
+Kabupaten Pekalongan,Kabupaten,Sumatera Utara,110.61,3.0,7.24,80.97,1062,88.04,79.24,88.86,40.05,6.18,11.92
+Kabupaten Sorong,Kabupaten,Bali,124.74,3.52,8.55,78.64,2218,91.19,72.06,96.46,64.29,6.07,14.37
+Kabupaten Lhokseumawe,Kabupaten,Papua Barat Daya,65.75,6.85,5.9,79.1,1664,89.25,72.52,70.57,19.73,5.64,11.11
+Kabupaten Subulussalam,Kabupaten,Sumatera Barat,132.35,2.4,5.67,81.79,3161,89.1,72.69,81.78,46.59,4.14,9.53
+Kabupaten Bekasi,Kabupaten,Sulawesi Tenggara,65.5,7.36,7.08,77.12,1998,94.7,76.74,71.33,31.73,4.38,8.76
+Kabupaten Tebingtinggi,Kabupaten,Kalimantan Tengah,32.42,15.3,5.67,70.97,1651,84.82,78.27,57.47,13.4,3.79,12.74
+Kabupaten Pasuruan,Kabupaten,Papua,140.35,4.01,6.31,81.29,711,96.67,67.73,89.1,58.98,5.13,10.28
+Kabupaten Binjai,Kabupaten,Sulawesi Utara,141.77,1.9,8.46,85.05,838,91.13,72.06,86.55,61.14,4.76,13.95
+Kabupaten Bandung,Kabupaten,Bali,137.07,3.81,7.22,79.41,2984,90.78,71.06,85.22,51.78,5.4,7.0
+Kabupaten Dumai,Kabupaten,Sulawesi Tenggara,119.07,4.88,6.05,81.06,1433,99.5,71.26,91.33,44.51,5.04,9.41
+Kabupaten Magelang,Kabupaten,Papua Barat,144.88,3.32,7.35,83.64,366,94.04,69.95,97.68,56.4,6.19,4.12
+Kabupaten Tangerang Selatan,Kabupaten,Kalimantan Utara,53.93,12.37,5.93,69.03,2186,89.53,73.75,51.32,12.96,7.38,5.74
+Kabupaten Banjarbaru,Kabupaten,Jambi,89.41,8.21,4.9,73.34,1372,96.56,67.65,76.87,36.45,5.39,6.99
+Kabupaten Pariaman,Kabupaten,Kalimantan Tengah,115.45,4.89,6.08,76.79,1904,95.18,68.79,90.99,51.49,6.08,16.77
+Kabupaten Tarakan,Kabupaten,Kalimantan Barat,48.66,8.64,5.3,75.84,824,89.17,68.74,80.09,26.59,4.31,14.72
+Kabupaten Tegal,Kabupaten,Sulawesi Selatan,56.21,9.33,6.26,72.55,518,86.68,73.39,73.93,38.36,6.18,10.99
+Kabupaten Kota Administrasi Jakarta Utara,Kabupaten,Sulawesi Tengah,62.83,10.84,7.54,77.96,669,91.61,73.26,78.51,24.34,6.8,14.6
+Kabupaten Lubuklinggau,Kabupaten,Papua Tengah,99.94,4.55,7.0,80.23,4609,92.03,71.45,93.0,71.97,5.93,15.55
+Kabupaten Magelang,Kabupaten,Jawa Tengah,41.79,21.39,5.43,70.0,2338,85.91,70.33,62.66,17.11,4.3,13.76
+Kabupaten Tegal,Kabupaten,Sulawesi Utara,145.58,3.96,9.67,80.99,1112,92.48,74.55,94.67,53.45,5.11,11.71
+Kabupaten Kota Administrasi Jakarta Timur,Kabupaten,Papua Pegunungan,51.79,7.29,6.69,77.15,1507,85.7,74.1,81.0,30.35,5.82,13.97
+Kabupaten Parepare,Kabupaten,Sulawesi Tengah,102.11,1.85,7.6,81.04,1107,94.3,73.85,85.69,53.55,6.08,6.54
+Kabupaten Bontang,Kabupaten,Kalimantan Barat,84.54,8.52,5.43,76.29,470,82.24,67.43,67.34,32.86,6.51,9.48
+Kabupaten Magelang,Kabupaten,DI Yogyakarta,60.34,14.39,3.49,66.77,951,89.8,73.51,66.65,14.22,6.52,17.79
+Kabupaten Solok,Kabupaten,Papua Barat Daya,65.68,5.35,5.39,76.52,1843,88.76,72.1,72.22,23.3,4.64,11.08
+Kabupaten Kotamobagu,Kabupaten,Sulawesi Barat,35.76,18.67,6.24,65.31,849,88.58,67.65,51.49,7.52,4.48,7.98
+Kabupaten Solok,Kabupaten,Gorontalo,134.15,3.57,7.28,81.35,3173,95.7,68.1,89.81,58.37,6.23,15.25
+Kabupaten Serang,Kabupaten,Papua,33.52,18.46,6.74,66.75,1771,91.76,73.02,51.58,20.09,5.79,6.69
+Kabupaten Sungai Penuh,Kabupaten,DKI Jakarta,125.71,5.17,6.27,81.91,2072,88.69,75.37,82.34,52.11,5.07,14.26
+Kabupaten Kendari,Kabupaten,Nusa Tenggara Timur,57.76,7.95,5.63,76.45,2326,86.82,67.18,75.78,29.08,7.15,17.53
+Kabupaten Magelang,Kabupaten,Sumatera Selatan,104.15,4.19,7.5,81.53,716,85.55,69.25,93.18,58.59,4.57,11.73
+Kabupaten Depok,Kabupaten,Kalimantan Barat,115.68,4.18,9.49,79.84,1972,89.38,74.23,92.96,63.0,5.88,7.05
+Kabupaten Pekanbaru,Kabupaten,Jawa Tengah,147.38,4.39,7.24,81.08,2572,100.0,69.64,94.73,58.74,4.02,13.22
+Kabupaten Banjarbaru,Kabupaten,Sumatera Utara,120.82,3.77,7.95,79.32,3219,98.96,69.7,93.46,43.15,4.85,15.44
+Kabupaten Padang Sidempuan,Kabupaten,Banten,41.13,15.86,5.23,65.16,1006,96.22,68.23,57.9,11.55,6.21,10.88
+Kabupaten Yogyakarta,Kabupaten,Jambi,42.2,18.37,5.54,70.14,887,83.57,69.52,64.78,13.34,8.35,16.98
+Kabupaten Banjar,Kabupaten,Sulawesi Selatan,102.98,2.18,8.48,82.09,1374,90.64,72.26,94.2,58.47,3.18,11.08
+Kabupaten Balikpapan,Kabupaten,Sulawesi Utara,36.49,16.53,8.19,69.73,1982,91.1,73.82,55.81,19.61,7.46,7.48
+Kabupaten Tomohon,Kabupaten,Sulawesi Tengah,139.47,2.57,8.56,79.16,2475,93.59,68.26,90.33,58.23,5.45,9.16
+Kabupaten Dumai,Kabupaten,Kepulauan Riau,91.12,3.78,6.19,86.85,935,94.11,78.27,92.16,36.98,3.81,4.48
+Kabupaten Banjarmasin,Kabupaten,Bengkulu,63.71,17.17,4.33,70.07,1827,93.62,68.96,39.55,15.02,5.49,8.3
+Kabupaten Manado,Kabupaten,Jawa Timur,135.11,2.6,7.59,79.01,1265,89.19,67.65,94.6,65.15,5.1,11.8
+Kabupaten Parepare,Kabupaten,Papua Barat,71.21,12.66,6.66,70.99,1872,90.95,71.84,59.96,23.79,6.62,16.39
+Kabupaten Bogor,Kabupaten,Riau,117.49,2.18,7.8,79.4,1042,88.79,72.17,91.75,67.42,6.25,3.01
+Kabupaten Batu,Kabupaten,Lampung,38.93,16.63,6.4,68.02,864,83.05,70.13,44.86,18.1,5.22,9.58
+Kabupaten Probolinggo,Kabupaten,Kepulauan Bangka Belitung,22.94,18.69,6.47,70.3,1493,91.99,74.01,50.04,13.99,4.67,12.33
+Kabupaten Pontianak,Kabupaten,Papua Barat,75.49,10.91,6.5,77.58,1909,84.69,76.21,78.5,39.87,6.1,10.23
+Kabupaten Meulaboh,Kabupaten,Gorontalo,40.21,16.89,5.66,69.39,2571,89.95,74.82,60.18,23.5,4.37,13.59
+Kabupaten Bandar Lampung,Kabupaten,Papua Tengah,63.09,15.35,4.35,67.7,1129,81.97,72.05,50.37,11.08,6.3,8.37
+Kabupaten Yogyakarta,Kabupaten,DKI Jakarta,60.19,17.53,6.23,67.68,2390,89.86,73.66,63.98,9.54,4.22,8.42
+Kabupaten Medan,Kabupaten,Gorontalo,77.17,6.1,6.26,73.27,2052,92.13,69.91,83.09,21.37,5.98,13.04
+Kabupaten Bekasi,Kabupaten,Banten,63.53,5.98,3.84,76.7,1236,92.4,71.09,68.61,30.67,5.07,14.93
+Kabupaten Palu,Kabupaten,Papua Barat,48.35,16.95,5.67,65.93,483,87.78,71.88,63.3,18.06,5.27,13.34
+Kabupaten Manado,Kabupaten,Banten,87.18,10.16,4.49,77.24,2590,99.06,75.07,85.97,32.71,5.65,16.18
+Kabupaten Sawahlunto,Kabupaten,Gorontalo,112.17,4.02,6.15,85.13,1999,82.0,73.1,85.91,60.26,3.3,14.5
+Kabupaten Kota Administrasi Jakarta Utara,Kabupaten,Nusa Tenggara Timur,147.7,2.91,8.12,84.91,2981,98.81,72.01,89.98,53.65,6.41,17.37
+Kabupaten Gorontalo,Kabupaten,Nusa Tenggara Barat,61.09,7.03,7.03,79.37,3487,86.35,70.99,81.38,23.84,5.74,18.22
+Kabupaten Magelang,Kabupaten,Kalimantan Tengah,122.81,4.41,6.96,82.09,1203,90.21,68.55,92.79,27.76,5.79,11.18
+Kabupaten Tanjungpinang,Kabupaten,Kepulauan Bangka Belitung,165.11,5.07,7.53,80.7,1695,85.21,68.61,91.7,57.29,6.02,14.52
+Kabupaten Malang,Kabupaten,Jawa Timur,36.96,18.69,4.57,69.51,1954,86.42,71.41,63.74,14.83,5.19,9.01
+Kabupaten Padangpanjang,Kabupaten,Kepulauan Riau,126.46,1.95,7.51,80.43,1438,91.4,74.62,90.98,58.55,4.75,7.19
+Kabupaten Denpasar,Kabupaten,Jambi,34.58,14.54,4.85,67.46,1681,91.98,70.33,48.93,12.72,4.99,8.29
+Kabupaten Palangkaraya,Kabupaten,Sulawesi Selatan,69.62,6.3,6.37,72.43,1683,100.0,73.05,75.84,32.11,4.4,11.62
+Kabupaten Payakumbuh,Kabupaten,Papua Selatan,27.24,15.76,4.37,70.83,864,97.69,71.04,54.15,14.42,7.23,15.26
+Kabupaten Palembang,Kabupaten,Sulawesi Selatan,117.23,4.37,6.89,78.14,1451,81.97,71.84,88.61,54.76,7.1,16.99
+Kabupaten Sorong,Kabupaten,DI Yogyakarta,44.38,18.85,4.83,65.59,1226,87.78,71.1,51.53,22.81,7.3,18.5
+Kabupaten Banjar,Kabupaten,Sulawesi Utara,143.28,3.84,6.8,78.97,1716,83.51,70.23,97.38,38.66,4.56,9.57
+Kabupaten Sungai Penuh,Kabupaten,Papua Pegunungan,39.61,14.36,6.03,66.79,986,85.41,71.31,59.54,21.09,6.58,12.78
+Kabupaten Langsa,Kabupaten,Maluku,102.03,4.48,5.4,83.36,661,84.57,73.6,92.04,45.54,6.63,9.45
+Kabupaten Pasuruan,Kabupaten,Kalimantan Timur,75.5,3.83,5.22,75.94,832,90.46,71.44,72.54,23.44,3.16,3.52
+Kabupaten Pasuruan,Kabupaten,Sulawesi Utara,38.93,17.37,2.45,68.0,1114,90.91,72.42,54.32,21.94,3.27,15.07
+Kabupaten Palopo,Kabupaten,Papua Selatan,134.31,4.01,11.93,76.83,1787,88.77,70.73,98.9,58.28,4.83,13.32
+Kabupaten Cimahi,Kabupaten,Maluku Utara,99.66,4.25,7.58,78.74,964,90.79,69.81,90.2,67.54,6.16,14.74
+Kabupaten Banjar,Kabupaten,Nusa Tenggara Barat,63.49,15.47,5.87,69.2,2245,88.03,71.81,67.07,11.41,5.49,13.01
+Kabupaten Tidore Kepulauan,Kabupaten,Maluku Utara,108.26,4.21,8.08,83.97,610,93.78,74.63,94.35,44.36,6.87,9.58
+Kabupaten Mataram,Kabupaten,Sulawesi Utara,67.25,4.72,5.41,77.99,1309,90.62,68.56,75.2,34.48,5.49,0.04
+Kabupaten Batu,Kabupaten,Sulawesi Tengah,126.26,1.87,9.21,82.55,551,97.74,74.8,93.87,69.13,5.16,16.54
+Kabupaten Pematangsiantar,Kabupaten,Sulawesi Barat,107.87,2.68,7.39,79.94,1241,90.76,70.29,87.77,67.34,3.58,13.08
+Kabupaten Palangkaraya,Kabupaten,Papua Selatan,81.32,3.93,5.13,85.97,2763,84.77,73.63,94.56,48.85,5.6,13.06
+Kabupaten Sungai Penuh,Kabupaten,Sulawesi Tengah,129.09,4.73,6.79,78.69,1593,83.35,79.24,85.2,47.02,6.92,14.41
+Kabupaten Tegal,Kabupaten,Sumatera Selatan,45.72,15.36,4.25,69.15,1834,88.22,66.28,59.8,8.79,4.54,10.35
+Kabupaten Pekalongan,Kabupaten,Kepulauan Bangka Belitung,63.88,17.67,3.86,69.97,1028,88.53,75.98,47.17,20.41,4.11,6.41
+Kabupaten Bekasi,Kabupaten,Jawa Barat,101.25,5.04,4.98,76.34,2700,86.68,70.77,87.74,52.41,6.55,4.52
+Kabupaten Padangpanjang,Kabupaten,Bali,41.11,16.57,5.65,67.98,841,91.27,69.05,58.24,5.0,5.46,13.79
+Kabupaten Banda Aceh,Kabupaten,Kalimantan Tengah,123.15,3.67,7.04,80.59,913,90.12,74.14,94.44,60.94,3.35,16.64
+Kabupaten Palu,Kabupaten,Sulawesi Barat,65.96,8.85,7.0,73.26,716,97.67,69.43,73.74,27.98,4.84,12.82
+Kabupaten Bengkulu,Kabupaten,Kalimantan Selatan,32.98,14.81,5.52,68.33,14,90.61,77.26,57.35,12.35,5.42,12.9
+Kabupaten Padang Sidempuan,Kabupaten,Nusa Tenggara Barat,51.93,12.19,6.9,69.4,3318,92.88,73.66,69.42,11.33,5.63,11.01
+Kabupaten Sibolga,Kabupaten,Bali,128.01,4.14,4.53,79.77,1443,95.09,66.15,89.07,50.48,5.54,4.73
+Kabupaten Palu,Kabupaten,Maluku,121.4,3.91,6.92,80.27,2083,88.35,73.74,96.4,56.33,4.69,15.42
+Kabupaten Samarinda,Kabupaten,Papua Selatan,134.74,5.07,5.77,82.72,1950,79.65,68.51,83.53,52.58,5.12,10.8
+Kabupaten Bukittinggi,Kabupaten,Kalimantan Timur,105.81,3.89,8.25,80.61,3155,86.58,70.16,88.98,66.29,5.89,10.57
+Kabupaten Subulussalam,Kabupaten,Jambi,107.91,4.74,4.59,84.64,1410,88.81,66.81,90.36,44.71,6.89,12.17
+Kabupaten Prabumulih,Kabupaten,Sumatera Utara,138.86,4.45,6.98,81.95,627,88.5,70.19,90.93,65.08,5.83,13.88
+Kabupaten Pematangsiantar,Kabupaten,Jawa Tengah,99.39,3.29,6.39,80.21,1406,87.13,68.88,94.21,45.05,3.77,7.05
+Kabupaten Madiun,Kabupaten,Kepulauan Riau,132.19,4.83,8.31,79.79,805,83.23,66.74,93.82,57.25,5.01,12.63
+Kabupaten Pasuruan,Kabupaten,Kepulauan Bangka Belitung,44.03,14.75,4.25,70.22,497,85.24,67.6,48.78,18.88,4.9,15.9
+Kabupaten Pangkalpinang,Kabupaten,Lampung,140.31,4.48,8.52,78.79,2830,83.02,74.68,90.68,55.32,6.29,19.32
+Kabupaten Padang,Kabupaten,Sulawesi Barat,65.08,9.42,8.08,74.76,2212,79.58,70.88,68.79,16.84,5.84,12.74
+Kabupaten Mojokerto,Kabupaten,Kalimantan Utara,138.51,3.72,9.28,79.1,2330,93.5,73.35,89.29,55.36,6.58,7.29
+Kabupaten Samarinda,Kabupaten,Lampung,163.34,5.02,8.74,84.56,764,92.61,68.85,85.37,56.85,6.16,17.48
+Kabupaten Pariaman,Kabupaten,Kalimantan Barat,120.43,4.28,5.51,80.31,1460,86.91,65.92,96.25,54.23,4.33,19.65
+Kabupaten Salatiga,Kabupaten,Papua Barat Daya,90.79,4.19,7.51,79.49,1512,100.0,66.99,90.92,55.5,6.46,11.31
+Kabupaten Pangkalpinang,Kabupaten,Kalimantan Barat,52.72,17.32,4.47,69.46,1798,92.19,75.17,44.99,18.02,5.77,12.59
+Kabupaten Malang,Kabupaten,Sulawesi Tengah,112.38,2.79,9.19,83.87,595,94.86,74.0,91.05,60.28,7.34,8.49
+Kabupaten Tasikmalaya,Kabupaten,Jambi,122.44,3.73,8.65,80.57,2221,84.42,76.07,88.51,65.29,6.57,12.54
+Kabupaten Palembang,Kabupaten,Bengkulu,70.96,9.11,4.94,76.06,61,96.52,71.01,65.09,36.14,5.19,9.49
+Kabupaten Palembang,Kabupaten,Lampung,105.68,5.42,4.01,84.55,424,97.38,69.16,91.69,38.34,4.25,16.55
+Kabupaten Kota Administrasi Jakarta Barat,Kabupaten,Kalimantan Timur,48.39,13.19,5.42,66.95,2032,90.81,77.28,65.71,20.31,5.4,7.27
+Kabupaten Palembang,Kabupaten,Kalimantan Utara,116.74,6.09,5.49,81.28,517,94.61,78.96,92.08,47.57,5.6,8.38
+Kabupaten Ambon,Kabupaten,Papua,51.41,8.52,6.9,76.95,407,93.17,74.74,77.99,25.88,3.85,18.36
+Kabupaten Palopo,Kabupaten,Aceh,50.74,20.2,3.86,66.27,3296,92.53,71.27,56.96,17.51,4.37,16.92
+Kabupaten Padangpanjang,Kabupaten,Maluku Utara,95.53,5.63,6.22,85.18,980,87.3,73.28,93.39,46.9,5.48,9.62
+Kabupaten Solok,Kabupaten,Sulawesi Tenggara,68.01,8.16,3.67,76.92,187,80.03,67.93,72.12,21.93,4.69,19.81
+Kabupaten Semarang,Kabupaten,Sulawesi Barat,119.48,3.68,8.4,81.26,2950,98.04,66.95,91.69,52.83,4.38,10.88
+Kabupaten Blitar,Kabupaten,Sulawesi Tenggara,110.71,4.01,7.27,85.33,2526,94.53,70.31,96.76,61.28,4.58,12.31
+Kabupaten Singkawang,Kabupaten,Papua Barat,80.34,8.28,4.22,74.39,3472,82.07,73.52,77.56,29.47,6.89,21.09
+Kabupaten Makassar,Kabupaten,Papua Selatan,40.96,17.47,5.77,69.39,1032,92.41,72.38,57.31,17.18,5.18,20.19
+Kabupaten Subulussalam,Kabupaten,Sulawesi Barat,38.25,14.79,7.19,67.34,2340,90.04,68.12,54.15,14.26,4.87,9.57
+Kabupaten Meulaboh,Kabupaten,Papua Barat Daya,69.07,8.85,6.22,72.45,2884,91.22,75.3,84.38,31.77,5.87,17.38
+Kabupaten Pasuruan,Kabupaten,Kalimantan Tengah,140.45,3.4,10.27,82.78,211,90.46,72.44,94.29,52.34,4.79,12.56
+Kabupaten Tidore Kepulauan,Kabupaten,Sumatera Selatan,89.06,9.39,4.66,75.78,1086,86.61,68.23,73.17,27.29,5.27,9.76
+Kabupaten Tarakan,Kabupaten,Gorontalo,71.41,5.55,9.09,80.25,3195,98.49,72.47,92.08,52.97,6.42,12.7
+Kabupaten Palangkaraya,Kabupaten,Sulawesi Barat,31.63,14.76,5.33,68.09,1419,89.26,68.82,56.47,14.54,4.68,6.86
+Kabupaten Samarinda,Kabupaten,Kalimantan Selatan,124.67,1.89,7.65,84.77,1138,88.68,68.97,88.49,27.17,4.88,18.12
+Kabupaten Tebingtinggi,Kabupaten,Maluku Utara,77.98,6.15,4.2,75.35,964,91.56,77.81,76.72,33.47,6.22,11.81
+Kabupaten Balikpapan,Kabupaten,Jawa Barat,43.17,14.93,6.38,67.75,998,82.14,72.97,58.32,15.26,5.34,14.0
+Kabupaten Kota Administrasi Jakarta Timur,Kabupaten,DI Yogyakarta,63.6,10.44,4.92,79.42,1975,85.02,73.27,67.51,33.04,6.68,3.13
+Kabupaten Sungai Penuh,Kabupaten,Bali,76.03,3.01,4.83,79.26,1302,99.34,66.5,74.51,21.78,4.35,17.99
+Kabupaten Bau-Bau,Kabupaten,Nusa Tenggara Barat,92.29,7.79,4.56,80.19,687,88.75,71.52,87.57,34.75,5.73,17.8
+Kabupaten Sawahlunto,Kabupaten,Papua Tengah,123.19,2.92,7.88,82.63,388,88.82,70.41,93.44,59.73,3.83,13.39
+Kabupaten Tangerang,Kabupaten,Papua Barat,180.23,1.66,7.97,82.28,200,90.16,69.73,92.49,59.32,3.21,16.78
+Kabupaten Surabaya,Kabupaten,Sumatera Selatan,149.17,3.55,8.23,83.15,1202,95.56,72.96,92.9,65.42,5.59,6.92
+Kabupaten Bengkulu,Kabupaten,Sulawesi Selatan,47.87,13.5,4.56,67.37,2831,98.6,68.33,50.54,25.62,5.47,6.83
+Kabupaten Serang,Kabupaten,Papua Tengah,116.09,2.58,9.24,80.21,3803,81.6,75.78,96.27,63.62,6.55,8.11
+Kabupaten Pangkalpinang,Kabupaten,Maluku,55.07,17.01,4.97,67.35,1500,92.91,69.63,52.97,25.25,4.62,16.33
+Kabupaten Serang,Kabupaten,Gorontalo,89.76,3.58,6.53,82.22,2192,92.67,69.04,89.1,51.17,5.12,16.78
+Kabupaten Tangerang,Kabupaten,Sumatera Selatan,80.74,5.25,6.15,72.04,552,84.83,74.29,78.28,43.28,3.86,9.47
+Kabupaten Bitung,Kabupaten,Jawa Timur,50.96,14.1,4.96,70.49,1160,90.85,71.63,60.95,16.33,5.86,10.01
+Kabupaten Banjarbaru,Kabupaten,Banten,67.81,6.02,5.76,74.38,1712,92.91,70.71,71.32,31.81,5.81,14.2
+Kabupaten Palembang,Kabupaten,Papua Barat Daya,75.34,6.35,5.95,76.73,1660,100.0,70.92,78.04,15.39,4.67,13.49
+Kabupaten Surakarta,Kabupaten,Maluku,73.75,10.39,4.54,77.46,1838,94.15,74.62,81.54,29.0,4.26,15.28
+Kabupaten Palembang,Kabupaten,Sulawesi Tenggara,69.22,8.15,5.87,75.7,380,87.03,72.54,85.15,29.41,6.63,14.41
+Kabupaten Serang,Kabupaten,Kalimantan Timur,36.49,23.46,5.46,71.55,2339,95.09,75.17,56.94,17.67,6.27,10.74
+Kabupaten Bengkulu,Kabupaten,Nusa Tenggara Barat,63.14,8.67,6.73,75.55,583,84.82,71.58,84.39,40.17,5.71,9.9
+Kabupaten Blitar,Kabupaten,Bali,157.04,3.92,8.04,78.13,632,94.06,71.53,86.74,61.69,8.64,21.23
+Kabupaten Pasuruan,Kabupaten,Lampung,126.37,3.39,9.0,84.41,877,91.91,73.49,85.45,49.28,6.47,7.2
+Kabupaten Kota Administrasi Jakarta Timur,Kabupaten,Kalimantan Tengah,75.26,4.86,5.67,77.96,1377,86.71,71.52,90.73,54.35,5.03,6.61
+Kabupaten Depok,Kabupaten,Papua Selatan,115.71,4.02,8.32,81.34,677,89.89,76.29,88.02,58.91,3.93,9.66
+Kabupaten Tarakan,Kabupaten,Jawa Tengah,136.58,4.75,7.55,79.62,3542,90.39,71.93,84.12,60.62,5.72,11.96
+Kabupaten Madiun,Kabupaten,Maluku,60.24,9.65,6.03,76.04,2164,86.24,75.01,72.15,39.12,4.9,8.87
+Kabupaten Probolinggo,Kabupaten,Papua Barat Daya,60.88,4.46,6.27,72.34,1413,88.25,71.02,70.63,15.47,4.36,7.31
+Kabupaten Banjarmasin,Kabupaten,Bengkulu,139.29,2.95,8.32,79.23,2086,86.94,72.77,92.72,67.82,5.16,12.03
+Kabupaten Meulaboh,Kabupaten,Nusa Tenggara Timur,123.49,3.34,8.21,79.01,100,82.91,72.48,87.94,51.67,4.51,14.05
+Kabupaten Jambi,Kabupaten,Kalimantan Utara,130.69,1.53,8.65,82.62,643,89.49,68.21,88.02,62.52,3.61,10.47
+Kabupaten Probolinggo,Kabupaten,Kalimantan Barat,108.14,3.6,5.32,81.2,1682,85.65,75.52,91.35,47.64,4.22,13.95
+Kabupaten Madiun,Kabupaten,Papua Selatan,153.64,3.98,7.8,79.94,529,87.01,75.71,96.14,51.46,5.78,8.13
+Kabupaten Bekasi,Kabupaten,Nusa Tenggara Barat,105.35,3.39,5.79,83.96,2328,94.45,70.61,83.14,60.87,5.25,6.27
+Kabupaten Pasuruan,Kabupaten,Riau,63.7,8.99,7.1,73.79,104,91.96,69.83,75.81,28.94,5.2,10.19
+Kabupaten Pematangsiantar,Kabupaten,Kepulauan Bangka Belitung,37.11,15.98,4.98,68.26,3153,89.7,74.99,52.9,16.6,4.01,12.63
+Kabupaten Yogyakarta,Kabupaten,Bengkulu,93.54,2.52,5.76,84.38,32,88.02,72.91,94.75,49.94,5.58,4.62
+Kabupaten Tebingtinggi,Kabupaten,Papua Pegunungan,59.32,7.87,6.34,71.61,2349,92.46,73.75,77.03,31.0,4.6,4.37
+Kabupaten Prabumulih,Kabupaten,Maluku,41.07,19.0,6.59,70.42,943,88.35,77.01,61.01,16.9,4.46,18.46
+Kabupaten Sabang,Kabupaten,Gorontalo,66.14,10.65,4.39,77.17,1718,94.05,69.47,73.58,20.09,3.9,11.63
+Kabupaten Payakumbuh,Kabupaten,Jawa Barat,108.69,4.55,7.45,81.88,1153,80.94,71.21,99.28,49.79,5.06,15.84
+Kabupaten Gorontalo,Kabupaten,Bali,49.62,12.46,5.37,70.34,2260,89.3,73.16,68.7,19.44,6.65,6.67
+Kabupaten Bekasi,Kabupaten,Lampung,104.76,3.23,6.88,84.46,1087,93.57,73.61,87.02,28.88,5.83,10.88
+Kabupaten Tasikmalaya,Kabupaten,Sulawesi Tengah,32.21,17.55,4.37,73.37,888,88.54,71.28,61.99,12.1,6.52,12.75
+Kabupaten Tegal,Kabupaten,Jambi,99.03,5.89,6.55,83.54,1811,79.55,78.05,86.96,50.9,6.69,10.41
+Kabupaten Kotamobagu,Kabupaten,Kepulauan Riau,107.95,3.85,8.09,81.71,2947,91.84,68.85,92.77,63.04,6.76,18.56
+Kabupaten Tangerang,Kabupaten,Papua Pegunungan,107.82,5.75,6.04,71.84,3423,85.13,66.93,81.32,26.16,4.93,4.1
+Kabupaten Cilegon,Kabupaten,Sumatera Selatan,145.02,1.43,8.03,76.84,1860,84.68,71.91,90.72,69.86,5.42,13.89
+Kabupaten Tangerang,Kabupaten,Lampung,31.33,17.78,2.5,67.74,1522,81.97,69.05,54.58,18.17,5.6,11.68
+Kabupaten Bandar Lampung,Kabupaten,Jawa Timur,39.21,14.56,5.9,67.96,76,79.74,74.35,57.38,25.85,4.72,10.73
+Kabupaten Subulussalam,Kabupaten,Gorontalo,37.19,15.22,6.8,70.6,348,74.8,69.57,64.04,7.92,6.36,14.07
+Kabupaten Makassar,Kabupaten,Kalimantan Barat,42.78,15.93,4.51,69.41,1799,93.66,70.75,63.36,6.92,6.1,23.26
+Kabupaten Magelang,Kabupaten,Kalimantan Barat,108.43,4.39,5.76,82.36,480,90.03,76.39,92.3,49.56,5.85,15.85
+Kabupaten Solok,Kabupaten,Bengkulu,125.26,4.25,8.28,79.1,867,89.95,72.89,93.27,54.05,4.21,16.22
+Kabupaten Sawahlunto,Kabupaten,DI Yogyakarta,76.86,6.59,4.26,75.71,1136,78.96,70.83,75.32,30.79,5.09,14.53
+Kabupaten Surabaya,Kabupaten,Sumatera Selatan,116.04,5.18,6.09,83.62,1579,94.7,70.84,91.1,65.16,4.3,17.68
+Kabupaten Cimahi,Kabupaten,Banten,127.73,3.72,9.23,78.94,1367,89.36,67.5,94.38,56.46,4.62,17.4
+Kabupaten Kota Administrasi Jakarta Pusat,Kabupaten,Papua Tengah,123.29,3.94,6.74,81.41,1731,94.73,69.67,96.78,46.4,6.96,5.88
+Kabupaten Tanjungpinang,Kabupaten,DKI Jakarta,134.44,3.63,6.26,78.22,892,88.31,74.87,87.73,39.68,5.61,13.23
+Kabupaten Padangpanjang,Kabupaten,Sulawesi Selatan,34.04,13.36,7.0,67.53,1502,94.35,75.82,69.59,13.78,5.29,10.45
+Kabupaten Sorong,Kabupaten,Maluku,69.33,8.68,6.69,76.01,1881,90.56,67.44,81.71,41.47,2.77,13.55
+Kabupaten Ambon,Kabupaten,Sumatera Barat,128.1,2.99,8.24,80.88,753,93.95,71.35,96.51,60.52,5.93,10.09
+Kabupaten Pontianak,Kabupaten,Nusa Tenggara Timur,62.2,8.17,5.81,76.96,1067,92.97,71.11,76.39,17.15,5.15,15.95
+Kabupaten Lhokseumawe,Kabupaten,Sulawesi Barat,99.32,2.46,6.34,81.03,1991,88.95,72.92,85.17,46.6,7.21,10.63
+Kabupaten Pekalongan,Kabupaten,Jawa Timur,73.34,6.98,4.95,74.83,3849,85.42,70.75,75.13,32.52,5.34,13.58
+Kabupaten Salatiga,Kabupaten,Papua Barat Daya,135.27,4.78,5.57,76.23,65,73.96,73.71,90.02,66.58,5.64,7.64
+Kabupaten Manado,Kabupaten,Sulawesi Tenggara,95.22,3.03,6.61,80.75,643,83.37,71.23,92.47,25.16,4.86,15.19
+Kabupaten Parepare,Kabupaten,Papua Selatan,92.81,3.55,8.56,84.71,303,77.04,74.53,90.07,61.95,5.39,16.71
+Kabupaten Kota Administrasi Jakarta Utara,Kabupaten,Kepulauan Riau,53.52,9.04,7.67,76.84,70,95.78,70.17,79.66,30.06,5.9,5.75
+Kabupaten Banjarbaru,Kabupaten,Kepulauan Riau,92.31,5.44,6.15,84.91,2392,86.05,74.1,89.61,33.26,5.43,5.83
+Kabupaten Tangerang Selatan,Kabupaten,Riau,133.29,5.7,8.49,80.88,1709,83.54,72.7,96.3,61.26,6.44,8.66
+Kabupaten Depok,Kabupaten,Kalimantan Barat,87.09,7.82,4.91,78.0,1208,88.7,73.48,76.28,35.32,5.69,4.02
+Kabupaten Parepare,Kabupaten,Gorontalo,93.18,4.93,6.37,80.95,521,88.49,70.2,83.21,39.36,4.43,11.73
+Kabupaten Salatiga,Kabupaten,Sulawesi Barat,74.37,12.19,4.29,78.32,1703,86.71,72.56,83.84,24.55,6.91,14.42
+Kabupaten Bukittinggi,Kabupaten,Sulawesi Tengah,76.1,7.14,4.32,75.58,444,89.63,69.05,85.24,19.31,4.61,10.31
+Kabupaten Kota Administrasi Jakarta Barat,Kabupaten,Papua,31.34,13.08,5.9,66.39,2231,88.02,70.61,46.81,11.85,5.44,5.02
+Kabupaten Cilegon,Kabupaten,Gorontalo,117.42,4.38,6.09,84.01,1654,87.32,71.94,84.36,57.02,5.29,16.88
+Kabupaten Tidore Kepulauan,Kabupaten,Sumatera Barat,34.23,13.71,6.24,67.81,1098,92.41,68.54,64.3,23.5,6.15,12.8
+Kabupaten Batu,Kabupaten,Kalimantan Tengah,75.68,6.71,4.14,77.01,2441,89.96,77.85,65.62,27.78,6.43,9.38
+Kabupaten Subulussalam,Kabupaten,Sumatera Utara,110.41,3.95,4.92,80.12,1547,87.75,66.98,87.2,31.71,5.8,14.86
+Kabupaten Bekasi,Kabupaten,Jawa Timur,113.41,3.68,7.09,83.36,1776,94.98,70.21,91.54,41.4,7.5,9.9
+Kabupaten Ambon,Kabupaten,Nusa Tenggara Barat,110.49,3.33,6.72,78.52,1635,93.97,73.94,87.27,39.26,3.03,20.17
+Kabupaten Binjai,Kabupaten,Jawa Barat,47.95,13.67,5.36,69.35,892,86.98,69.94,53.33,15.99,3.97,12.58
+Kabupaten Bitung,Kabupaten,Papua Barat,50.85,17.54,6.02,69.65,142,84.5,69.11,54.27,19.2,6.48,15.77
+Kabupaten Kupang,Kabupaten,Nusa Tenggara Barat,139.75,4.57,7.12,81.7,1384,87.08,73.62,91.5,65.08,6.28,9.33
+Kabupaten Kota Administrasi Jakarta Timur,Kabupaten,Papua Barat Daya,44.39,12.82,2.7,69.4,449,87.25,65.34,62.26,16.31,6.77,7.66
+Kabupaten Metro,Kabupaten,Maluku Utara,128.83,4.95,5.6,79.73,1602,86.59,66.66,91.75,41.25,3.17,12.91
+Kabupaten Sungai Penuh,Kabupaten,Maluku,63.26,6.89,6.5,78.35,2000,82.22,72.67,76.36,27.62,5.95,14.72
+Kabupaten Batam,Kabupaten,Sulawesi Selatan,46.76,6.48,4.92,76.2,1005,86.51,75.45,80.88,40.48,5.7,17.07
+Kabupaten Kotamobagu,Kabupaten,Kalimantan Tengah,114.33,2.84,5.17,78.9,3349,93.22,75.49,93.31,57.51,4.82,7.37
+Kabupaten Tual,Kabupaten,DKI Jakarta,80.2,8.84,5.91,76.77,2794,91.72,74.54,79.94,38.99,5.91,10.16
+Kabupaten Surakarta,Kabupaten,Sulawesi Selatan,52.57,11.82,6.25,66.61,2053,88.83,67.22,60.0,10.77,5.82,9.69
+Kabupaten Meulaboh,Kabupaten,Nusa Tenggara Timur,53.81,16.0,5.6,67.08,2356,97.39,69.58,53.87,12.71,6.48,3.32
+Kabupaten Bogor,Kabupaten,Papua Tengah,92.09,3.04,5.15,78.83,1879,92.45,72.8,92.06,46.29,6.06,11.72
+Kabupaten Madiun,Kabupaten,Sulawesi Barat,92.2,5.06,5.91,80.13,1082,90.72,73.05,89.11,40.7,4.5,10.05
+Kabupaten Pontianak,Kabupaten,Kalimantan Tengah,82.89,8.99,7.88,78.36,2263,88.73,70.35,84.87,20.28,5.57,15.78
+Kabupaten Kendari,Kabupaten,Kalimantan Tengah,117.51,3.12,7.24,80.72,1281,92.83,68.88,91.08,45.57,7.35,4.72
+Kabupaten Banjar,Kabupaten,Sulawesi Tengah,101.03,4.37,7.08,81.8,1268,95.97,74.52,89.71,51.28,6.27,8.14
+Kabupaten Tual,Kabupaten,Papua Selatan,44.21,15.1,4.19,69.72,429,97.6,69.31,54.24,18.28,5.62,15.17
+Kabupaten Yogyakarta,Kabupaten,Sulawesi Selatan,101.44,4.85,5.27,84.9,1200,93.04,70.25,90.07,43.23,4.65,11.11
+Kota Kediri,Kota,Jawa Tengah,67.35,10.14,5.43,80.66,3491,97.35,74.62,85.04735041823886,31.11,7.19,21.11
+Kota Bengkulu,Kota,Kalimantan Utara,98.78,5.58,4.92,77.77,242,94.98,75.32,84.9812047033336,41.82,5.72,22.46
+Kota Subulussalam,Kota,Maluku Utara,91.33,9.12,5.78,80.87,1861,94.24,74.31,92.1753319726376,47.18,6.49,19.43
+Kota Tomohon,Kota,Gorontalo,109.9,3.27,4.98,86.88,3035,98.44,69.32,92.46287727796992,50.39,5.98,15.47
+Kota Jayapura,Kota,DI Yogyakarta,135.93,4.53,7.61,84.54,2499,92.8,77.19,96.71250557741217,71.31,6.43,8.28
+Kota Semarang,Kota,Papua Tengah,115.29,3.59,7.84,82.64,1669,88.95,69.34,85.25723203054918,53.66,6.81,16.64
+Kota Langsa,Kota,Nusa Tenggara Timur,140.49,4.19,9.14,86.23,1074,94.31,74.5,93.214529055666,64.83,6.63,16.23
+Kota Sukabumi,Kota,Maluku Utara,136.22,3.9,9.15,83.37,2296,99.45,74.43,91.17693189800086,51.72,5.43,13.64
+Kota Kota Administrasi Jakarta Barat,Kota,Sumatera Utara,95.78,6.18,5.36,82.33,4478,90.11,75.96,79.71915079669125,38.25,4.94,20.11
+Kota Bekasi,Kota,Banten,70.56,7.89,7.11,80.72,2635,99.41,73.6,85.25658324119051,36.38,4.96,19.33
+Kota Batam,Kota,DKI Jakarta,129.08,1.85,7.06,82.03,4926,96.58,74.62,95.83456995220702,66.22,5.8,18.55
+Kota Pariaman,Kota,Papua Tengah,147.91,3.33,6.53,82.01,4366,96.73,74.74,89.66438420676332,54.66,7.41,13.58
+Kota Subulussalam,Kota,Papua Tengah,164.11,2.76,7.89,84.19,3621,94.89,79.78,96.81927223736798,66.78,7.18,19.61
+Kota Palopo,Kota,Sumatera Selatan,127.01,4.21,7.52,84.05,1255,95.63,74.02,93.08930702420226,49.43,7.59,16.1
+Kota Mojokerto,Kota,Lampung,121.22,2.75,7.45,83.95,2313,95.1,72.27,96.58189472867898,69.79,6.7,18.59
+Kota Subulussalam,Kota,Lampung,92.44,6.5,6.41,82.21,1870,92.4,75.2,82.57452871478993,38.97,7.1,14.72
+Kota Tanjungbalai,Kota,Kepulauan Riau,140.28,2.39,7.97,83.59,2501,97.17,72.46,93.00548470964272,71.4,6.67,19.36
+Kota Medan,Kota,Nusa Tenggara Timur,90.76,4.51,6.25,76.63,4695,95.05,73.05,82.73618372451908,45.21,6.65,16.1
+Kota Batam,Kota,Nusa Tenggara Barat,98.59,3.58,8.48,85.4,3918,95.87,71.62,93.8094589623144,49.12,5.02,29.78
+Kota Tanjungbalai,Kota,Maluku,138.89,3.53,7.85,78.82,2900,94.66,75.53,95.6594835064082,63.67,5.85,9.68
+Kota Pontianak,Kota,Banten,154.72,1.0,6.45,84.48,1406,92.88,74.47,97.01404054427071,64.71,4.4,12.3
+Kota Pekalongan,Kota,Papua Tengah,136.74,4.63,6.58,85.51,2294,95.92,74.5,88.2578197882376,54.62,7.32,11.63
+Kota Palopo,Kota,Sulawesi Utara,136.3,2.92,6.84,83.63,3406,95.72,75.17,91.46298068651767,49.9,6.8,20.62
+Kota Palangkaraya,Kota,Papua,69.24,8.24,4.81,80.18,3639,93.59,73.48,87.09869392351435,24.62,7.35,12.73
+Kota Pangkalpinang,Kota,Kepulauan Bangka Belitung,110.49,3.28,7.69,83.72,232,93.41,73.88,97.49911163700776,53.72,6.48,2.88
+Kota Tebingtinggi,Kota,Nusa Tenggara Barat,195.98,3.33,8.65,85.36,4923,95.39,74.72,100.0,69.35,5.52,11.87
+Kota Madiun,Kota,Kalimantan Selatan,74.69,3.8,5.92,75.63,3720,93.43,81.15,84.95458262071855,37.75,7.36,9.78
+Kota Makassar,Kota,Nusa Tenggara Barat,129.19,2.59,5.99,81.32,4951,97.98,77.75,95.29665007227776,45.23,5.15,18.38
+Kota Cilegon,Kota,Nusa Tenggara Timur,94.49,5.55,5.23,82.22,2266,91.34,73.86,85.13747937866027,42.45,5.88,10.68
+Kota Samarinda,Kota,Kalimantan Barat,84.85,3.12,4.88,80.34,1973,91.92,74.25,87.01895260138947,35.26,6.64,20.64
+Kota Samarinda,Kota,Papua Barat Daya,77.55,4.19,6.27,77.35,4740,95.47,72.46,81.40873680569399,47.28,6.21,21.31
+Kota Langsa,Kota,Maluku Utara,118.24,4.55,8.29,87.33,5621,96.34,74.0,94.91572937959405,54.11,5.55,17.19
+Kota Kediri,Kota,Gorontalo,65.64,6.21,7.1,74.62,2810,96.63,75.01,91.67241050897258,45.86,7.23,20.91
+Kota Bogor,Kota,Maluku,117.0,3.39,8.29,83.17,5060,92.78,72.33,94.54365619806038,73.74,5.61,18.17
+Kota Bukittinggi,Kota,Kalimantan Selatan,88.6,9.01,6.79,80.94,3206,98.18,74.9,85.63427700305219,28.27,6.5,14.41
+Kota Pagaralam,Kota,Papua Selatan,124.4,2.68,8.81,81.69,5178,94.12,77.91,95.52857751028667,60.3,7.53,15.59
+Kota Magelang,Kota,Sulawesi Barat,124.83,1.0,7.03,80.25,4084,88.34,72.6,98.75693925492301,65.58,6.89,17.43
+Kota Kota Administrasi Jakarta Pusat,Kota,Jawa Tengah,82.79,7.63,7.64,78.56,7088,88.7,76.37,84.34684901329035,39.35,5.89,18.83
+Kota Pontianak,Kota,Banten,75.14,6.4,6.71,85.23,2864,93.64,71.41,88.04018094701036,32.06,5.67,19.66
+Kota Bekasi,Kota,Sulawesi Utara,102.06,4.25,7.49,82.53,4600,95.03,74.52,93.57541108798645,61.19,6.08,13.44
+Kota Kupang,Kota,Sulawesi Selatan,87.11,5.24,7.16,84.8,3221,90.2,79.55,93.82627675036927,44.85,4.77,10.84
+Kota Jambi,Kota,Kalimantan Tengah,78.4,9.08,6.01,76.53,4307,97.15,79.79,90.2716918037867,43.12,8.19,12.57
+Kota Tangerang,Kota,Maluku,109.36,7.27,6.5,75.62,4742,98.21,70.85,83.14807117305902,32.31,5.98,21.61
+Kota Batam,Kota,Sulawesi Utara,141.27,3.53,8.85,83.68,1817,97.13,75.04,95.4573700438634,58.92,5.86,13.88
+Kota Balikpapan,Kota,Kepulauan Riau,138.9,3.85,8.16,80.32,3547,99.82,74.96,97.48730355108034,63.98,6.29,10.11
+Kota Sabang,Kota,Sumatera Barat,121.05,3.81,5.44,84.4,5055,96.0,77.96,94.30237321793442,50.29,5.01,16.68
+Kota Padang,Kota,Papua,86.27,4.36,6.96,83.65,3626,92.86,71.36,83.91496962758085,41.54,5.29,9.04
+Kota Banjarbaru,Kota,Kalimantan Selatan,155.67,3.08,6.65,85.78,3602,98.09,76.0,90.63474669143234,44.63,6.25,16.39
+Kota Sibolga,Kota,Gorontalo,132.2,3.4,5.97,84.09,2779,100.0,74.92,90.77893402324675,50.57,4.6,15.33
+Kota Bandung,Kota,Papua Barat,155.39,4.47,7.91,79.84,2845,94.23,74.86,97.63367402286197,58.1,6.69,12.58
+Kota Surabaya,Kota,Aceh,80.89,6.47,6.15,79.2,4088,96.36,71.84,86.1800288761129,43.91,6.05,18.4
+Kota Purwokerto,Kota,Kepulauan Riau,159.58,2.11,7.84,81.85,2888,97.72,75.25,97.07282779978269,70.17,5.88,14.94
+Kota Depok,Kota,Kepulauan Riau,138.44,3.53,9.28,82.3,2196,94.97,75.27,95.55430510608993,46.3,8.92,15.08
+Kota Palembang,Kota,Maluku,122.4,3.07,6.43,82.82,4960,93.49,74.7,96.03205056459032,68.97,5.23,10.36
+Kota Payakumbuh,Kota,Kalimantan Selatan,89.65,3.95,5.59,77.01,1547,89.44,74.75,86.7484159314513,50.61,6.02,17.09
+Kota Palembang,Kota,Sulawesi Tengah,78.31,6.1,6.37,81.08,3820,92.25,78.46,74.22475614840859,35.42,5.36,15.79
+Kota Banjarbaru,Kota,Sumatera Selatan,156.12,2.21,6.65,82.14,2230,97.78,74.34,98.05888111185408,63.32,5.49,16.75
+Kota Batam,Kota,Papua Selatan,160.42,5.18,9.33,85.32,3593,95.32,72.84,94.98806760202429,59.87,5.82,18.0
+Kota Payakumbuh,Kota,Kalimantan Tengah,90.41,7.51,6.29,77.99,6177,95.04,74.55,81.43049686675579,29.61,5.07,30.68
+Kota Surakarta,Kota,Maluku Utara,68.9,5.64,6.42,80.2,4259,91.83,74.49,88.78966027607842,50.65,6.31,26.34
+Kota Bengkulu,Kota,Sumatera Barat,64.03,8.91,6.18,80.68,4626,96.96,76.94,83.49002641682034,32.1,5.99,13.0
+Kota Sukabumi,Kota,Jambi,96.94,4.02,7.42,82.07,1275,92.55,72.73,92.38427898011012,46.73,5.59,12.31
+Kota Batam,Kota,Nusa Tenggara Timur,95.71,5.22,8.25,82.44,5286,92.54,77.18,94.81726418996082,52.92,5.45,9.32
+Kota Palangkaraya,Kota,Sumatera Selatan,159.48,4.09,11.09,80.6,4675,90.59,72.47,97.39783937016158,62.95,5.22,16.39
+Kota Kendari,Kota,Bengkulu,75.38,7.82,7.03,80.2,1674,99.09,73.79,92.09393819830434,40.91,6.91,23.87
+Kota Sorong,Kota,Bengkulu,154.13,1.3,7.58,85.65,4638,97.09,75.56,95.66175462871436,65.4,5.79,14.44
+Kota Pariaman,Kota,DKI Jakarta,97.87,7.61,5.74,81.16,2361,92.06,74.46,83.35482942435108,32.04,7.23,11.97
+Kota Sawahlunto,Kota,Kalimantan Barat,128.39,2.54,6.74,80.98,4310,95.67,72.6,93.33838531253039,48.64,7.08,17.05
+Kota Metro,Kota,Sumatera Barat,148.97,2.79,7.98,83.44,2691,94.24,75.51,96.95117687185717,56.27,7.19,12.14
+Kota Tanjungpinang,Kota,Riau,135.04,2.29,7.7,82.31,4141,89.89,73.88,97.54160443997594,59.73,5.67,24.37
+Kota Pekanbaru,Kota,Kalimantan Timur,139.5,1.0,6.5,83.07,3751,98.49,73.92,97.22754171157982,66.88,6.89,7.84
+Kota Metro,Kota,Sulawesi Tenggara,108.71,1.39,6.73,83.91,2108,94.43,72.01,94.34230447667956,50.43,7.36,14.48
+Kota Solok,Kota,Banten,77.67,9.68,4.76,76.75,4147,97.22,80.14,78.51889837565717,37.52,3.75,19.04
+Kota Kota Administrasi Jakarta Barat,Kota,Sulawesi Selatan,76.64,5.33,5.38,77.18,3534,99.05,71.97,92.42262417301725,43.9,4.67,5.11
+Kota Padang Sidempuan,Kota,Jawa Barat,112.41,3.36,7.1,84.3,3859,97.2,71.21,89.76682950680176,55.62,6.31,10.06
+Kota Pekalongan,Kota,Jawa Barat,117.85,3.73,7.09,82.3,5225,94.38,77.24,94.01881946855326,39.28,5.47,13.38
+Kota Kota Administrasi Jakarta Timur,Kota,Sulawesi Utara,73.54,8.25,5.29,80.29,2644,91.46,75.07,82.08773801165354,24.17,4.81,20.63
+Kota Cirebon,Kota,Banten,143.18,2.62,9.16,84.93,839,92.94,73.77,95.9598024964607,61.14,6.11,14.27
+Kota Tomohon,Kota,Papua Barat Daya,137.38,2.59,6.94,86.37,2597,93.1,73.3,95.0254756418649,49.58,5.46,19.78
+Kota Padang,Kota,Jawa Timur,140.56,1.45,10.27,83.64,3666,100.0,72.78,93.18611319897366,62.79,6.98,23.0
+Kota Bengkulu,Kota,Bali,132.43,2.52,7.46,82.59,5135,92.76,71.07,95.92682005131414,68.3,5.98,17.47
+Kota Pariaman,Kota,Bali,88.74,5.85,6.12,82.03,2749,94.49,78.27,85.90867084481255,35.39,5.82,15.9
+Kota Banda Aceh,Kota,Aceh,135.35,3.9,10.46,83.9,76,97.24,75.27,96.16554580757085,65.18,6.43,12.44
+Kota Banjarmasin,Kota,Nusa Tenggara Timur,79.23,5.68,7.02,78.24,1586,94.61,73.7,94.41330161054898,41.02,3.81,24.0
+Kota Palembang,Kota,Papua Selatan,137.66,3.73,7.17,81.24,1923,87.4,74.55,92.5491485813337,55.89,5.86,16.68
+Kota Tasikmalaya,Kota,Jambi,159.57,3.44,8.76,85.39,4439,91.28,71.99,92.96206043837337,67.52,5.25,12.69
+Kota Cirebon,Kota,Kalimantan Timur,96.3,5.27,5.14,77.78,3231,94.67,77.58,89.59316167077105,38.09,5.25,22.58
+Kota Bandung,Kota,Kalimantan Barat,88.16,6.18,8.5,76.89,4928,100.0,78.34,82.23157120216497,29.37,7.22,15.01
+Kota Ambon,Kota,Sulawesi Tenggara,79.52,3.16,8.04,79.94,2040,96.22,74.65,81.54021547565259,47.3,6.64,15.68
+Kota Sawahlunto,Kota,Bali,115.98,2.88,9.55,82.94,3460,93.13,76.49,97.55023024317818,59.77,6.03,19.45
+Kota Yogyakarta,Kota,Kalimantan Barat,144.58,3.89,7.27,82.0,2983,93.88,73.04,93.99164166799929,46.27,4.04,12.66
+Kota Balikpapan,Kota,Sulawesi Utara,148.87,1.45,8.52,86.8,4086,98.5,73.55,98.04611311050448,73.22,5.36,2.3
+Kota Tidore Kepulauan,Kota,Bengkulu,146.35,4.74,6.45,83.49,5187,89.77,75.82,91.73841365892712,52.68,5.72,16.57
+Kota Pematangsiantar,Kota,Sulawesi Utara,91.88,6.12,5.9,78.57,3830,91.19,74.24,88.85158100894141,40.93,6.9,16.19
+Kota Batam,Kota,Kalimantan Timur,94.89,10.03,7.04,79.19,3247,94.02,75.78,81.44505414902136,20.13,5.85,14.4
+Kota Kota Administrasi Jakarta Selatan,Kota,Nusa Tenggara Timur,58.31,4.62,6.48,82.43,4928,92.57,75.73,83.51237308127189,40.29,5.26,20.32
+Kota Binjai,Kota,Nusa Tenggara Timur,127.73,3.5,6.22,85.41,2990,95.69,76.57,100.0,42.94,5.44,1.83
+Kota Salatiga,Kota,Sulawesi Tengah,172.18,3.56,6.76,81.78,4907,94.47,75.17,99.13636485905465,72.24,5.87,21.64
